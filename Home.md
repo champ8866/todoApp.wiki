@@ -1,17 +1,6 @@
-## Download Instruction
-
-Run `git clone https://github.com/champ8866/todoApp` to download the project to your computer.
-
-
-## Database Setup
-
-Download and install MogoDB.
-Make sure that the database is running at `127.0.0.1:27017`
 
 
 ## Project Setup
-
-
 
 
 ## Server Side Setup
@@ -27,4 +16,16 @@ Run `npm start` to run the NodeJS Server. (make sure no other app running on por
 
 
 
+## Client Side Setup
+
 Now run `cd todoApp-Server` to go inside the directory
+
+Run `npm install` to install all the dependencies.
+
+Run `npm start` to run the App.(It will run on 3006 port)
+
+Register few users
+
+Login into any using credential of any user and add todos.
+
+Each user have different todos.
